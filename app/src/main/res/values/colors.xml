@@ -1,0 +1,13 @@
+<resources>
+    <!-- Core color palette for the UI. -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="primary">#2F5D50</color>
+    <color name="primary_variant">#24483E</color>
+    <color name="secondary">#C49B3A</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_surface">#000000</color>
+    <color name="background">#F7F4EE</color>
+</resources>

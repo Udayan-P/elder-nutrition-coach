@@ -1,0 +1,14 @@
+<!-- Tag chip for recipe metadata. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/tag_background"
+    android:ellipsize="end"
+    android:maxLines="1"
+    android:paddingLeft="12dp"
+    android:paddingRight="12dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:text="tag"
+    android:textAppearance="@style/TextAppearance.ElderNutritionCoach.Body" />

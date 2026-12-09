@@ -1,0 +1,255 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <!-- Onboarding flow with consent, diet preferences, and continuation. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="#E6E6E6"
+            app:cardCornerRadius="36dp"
+            app:cardElevation="0dp">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:contentDescription="Heart icon"
+                android:src="@drawable/ic_heart"
+                android:tint="@android:color/white" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Welcome to Nutrition Coach"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="Simple nutrition support for everyday wellbeing"
+            android:textColor="#808080"
+            android:textSize="18sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="@android:color/white"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#CFCFCF"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:gravity="center"
+                        android:text="!"
+                        android:textColor="#6B6B6B"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:background="@drawable/warning_circle" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:text="Important Safety Information"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/disclaimer_body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textSize="16sp" />
+
+                <CheckBox
+                    android:id="@+id/checkbox_ack"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:minHeight="48dp"
+                    android:text="I understand"
+                    android:textSize="18sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Select Dietary Preferences"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/diet_chip_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:singleSelection="false">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_diabetic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Diabetic-Friendly"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_low_sodium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Low Sodium"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_vegetarian"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Vegetarian"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_high_fiber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="High Fiber"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_low_cholesterol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Cholesterol Friendly"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_easy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Easy"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_high_protein"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="High Protein"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/continue_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@android:color/black"
+            android:textColor="@android:color/white"
+            app:cornerRadius="20dp"
+            android:text="Continue" />
+    </LinearLayout>
+</ScrollView>

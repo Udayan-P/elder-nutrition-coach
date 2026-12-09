@@ -1,0 +1,5 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Track colors for enabled/disabled switch states. -->
+    <item android:color="#1A1A1A" android:state_checked="true" />
+    <item android:color="#CFCFCF" />
+</selector>

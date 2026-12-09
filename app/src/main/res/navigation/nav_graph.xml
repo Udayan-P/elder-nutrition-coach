@@ -1,0 +1,84 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/onboardingFragment">
+
+    <!-- App navigation routes and argument definitions. -->
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.example.eldersnutritioncoach.OnboardingFragment"
+        android:label="">
+        <action
+            android:id="@+id/action_onboarding_to_home"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.eldersnutritioncoach.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_recipes"
+            app:destination="@id/recipesFragment" />
+        <action
+            android:id="@+id/action_home_to_grocery"
+            app:destination="@id/groceryListFragment" />
+        <action
+            android:id="@+id/action_home_to_dailyTip"
+            app:destination="@id/dailyTipFragment" />
+        <action
+            android:id="@+id/action_home_to_settings"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_home_to_chat"
+            app:destination="@id/chatFragment" />
+        <action
+            android:id="@+id/action_home_to_recipeDetail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipesFragment"
+        android:name="com.example.eldersnutritioncoach.RecipesFragment"
+        android:label="Recipes">
+        <action
+            android:id="@+id/action_recipes_to_recipeDetail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipeDetailFragment"
+        android:name="com.example.eldersnutritioncoach.RecipeDetailFragment"
+        android:label="Recipe Detail" />
+
+    <fragment
+        android:id="@+id/groceryListFragment"
+        android:name="com.example.eldersnutritioncoach.GroceryListFragment"
+        android:label="Grocery List" />
+
+    <fragment
+        android:id="@+id/dailyTipFragment"
+        android:name="com.example.eldersnutritioncoach.DailyTipFragment"
+        android:label="Daily Tip">
+        <argument
+            android:name="show_last_tip"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.eldersnutritioncoach.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.eldersnutritioncoach.ChatFragment"
+        android:label="Chat">
+        <argument
+            android:name="resume_chat"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+</navigation>

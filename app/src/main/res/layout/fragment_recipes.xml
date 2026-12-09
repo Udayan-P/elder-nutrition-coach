@@ -1,0 +1,240 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <!-- Scrollable recipes screen with search, filters, and list. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/back_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back"
+                android:padding="8dp"
+                android:src="@drawable/ic_back"
+                android:tint="@color/black" />
+
+            <TextView
+                android:id="@+id/page_title"
+                style="@style/TextAppearance.ElderNutritionCoach.PageTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Recipes" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/recipe_search"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:background="@android:drawable/edit_text"
+            android:hint="@string/search_recipes"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:padding="12dp"
+            android:singleLine="true"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.BodyLarge" />
+
+        <TextView
+            android:id="@+id/filter_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Filters"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.SectionTitle" />
+
+        <TextView
+            android:id="@+id/time_filter_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Time"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.Body" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/time_filter_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:chipSpacingHorizontal="8dp"
+            app:chipSpacingVertical="8dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/time_any"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:minHeight="48dp"
+            android:text="Any"
+            android:textSize="16sp"
+            app:chipBackgroundColor="@color/chip_background"
+            app:chipCornerRadius="20dp"
+            app:chipStrokeColor="@color/chip_stroke"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"
+            android:textColor="@color/chip_text" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/time_under_20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Under 20 min"
+            android:textSize="16sp"
+            app:chipBackgroundColor="@color/chip_background"
+            app:chipCornerRadius="20dp"
+            app:chipStrokeColor="@color/chip_stroke"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"
+            android:textColor="@color/chip_text" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/time_under_40"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="Under 40 min"
+            android:textSize="16sp"
+            app:chipBackgroundColor="@color/chip_background"
+            app:chipCornerRadius="20dp"
+            app:chipStrokeColor="@color/chip_stroke"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"
+            android:textColor="@color/chip_text" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            android:id="@+id/servings_filter_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Servings"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.Body" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/servings_filter_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:chipSpacingHorizontal="8dp"
+            app:chipSpacingVertical="8dp"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/servings_any"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:minHeight="48dp"
+            android:text="Any"
+            android:textSize="16sp"
+            app:chipBackgroundColor="@color/chip_background"
+            app:chipCornerRadius="20dp"
+            app:chipStrokeColor="@color/chip_stroke"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"
+            android:textColor="@color/chip_text" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/servings_one_two"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="1-2"
+            android:textSize="16sp"
+            app:chipBackgroundColor="@color/chip_background"
+            app:chipCornerRadius="20dp"
+            app:chipStrokeColor="@color/chip_stroke"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"
+            android:textColor="@color/chip_text" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/servings_three_plus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="3+"
+            android:textSize="16sp"
+            app:chipBackgroundColor="@color/chip_background"
+            app:chipCornerRadius="20dp"
+            app:chipStrokeColor="@color/chip_stroke"
+            app:chipStrokeWidth="1dp"
+            app:checkedIconVisible="false"
+            android:textColor="@color/chip_text" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            android:id="@+id/recipe_prompt_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Don't fancy any of these options? Try asking NutriMate for a recipe."
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.BodyLarge" />
+
+        <TextView
+            android:id="@+id/tag_filter_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Diet tags"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.Body" />
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/filter_tabs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:tabGravity="start"
+            app:tabIndicatorColor="@color/black"
+            app:tabIndicatorFullWidth="false"
+            app:tabIndicatorHeight="3dp"
+            app:tabMode="scrollable"
+            app:tabRippleColor="#CFCFCF"
+            app:tabSelectedTextColor="@color/black"
+            app:tabTextColor="#6B6B6B"
+            app:tabTextAppearance="@style/Widget.ElderNutritionCoach.TabText" />
+
+        <ProgressBar
+            android:id="@+id/recipes_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/recipes_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.Body"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recipes_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,553 @@
+[
+  {
+    "id": "recipe_low_salt_chicken_1",
+    "title": "Lemon Herb Chicken and Veggies",
+    "tags": ["low_salt", "easy", "high_protein"],
+    "time_minutes": 20,
+    "servings": 1,
+    "ingredients": [
+      "1 chicken breast",
+      "1 tbsp olive oil",
+      "1 tsp garlic powder",
+      "Black pepper",
+      "1 lemon",
+      "1 cup mixed vegetables (broccoli, carrots, peppers)"
+    ],
+    "steps": [
+      "Pat the chicken dry. Rub with olive oil, garlic powder, and pepper.",
+      "Cook chicken on a pan over medium heat, 6–7 minutes per side, until fully cooked.",
+      "Sauté vegetables for 5–7 minutes until tender.",
+      "Squeeze lemon over chicken and serve with vegetables."
+    ],
+    "notes": "Avoid salty sauces. Add dried herbs like oregano or parsley."
+  },
+  {
+    "id": "recipe_oats_breakfast_1",
+    "title": "Oats with Fruit and Nuts",
+    "tags": ["cholesterol_friendly", "easy", "high_fiber", "breakfast"],
+    "time_minutes": 7,
+    "servings": 1,
+    "ingredients": [
+      "1/2 cup oats",
+      "1 cup milk or water",
+      "1/2 banana or berries",
+      "1 tbsp nuts (optional)",
+      "Cinnamon (optional)"
+    ],
+    "steps": [
+      "Cook oats with milk or water until soft.",
+      "Top with fruit and nuts.",
+      "Add cinnamon if you like."
+    ],
+    "notes": "Good fiber choice for cholesterol support."
+  },
+  {
+    "id": "recipe_tuna_salad_1",
+    "title": "No-Salt Tuna Salad Wrap",
+    "tags": ["low_salt", "easy", "lunch"],
+    "time_minutes": 10,
+    "servings": 1,
+    "ingredients": [
+      "1 can tuna (no added salt if possible)",
+      "1 tbsp plain yogurt",
+      "1 tsp mustard (optional)",
+      "Chopped cucumber and tomato",
+      "1 whole-wheat wrap"
+    ],
+    "steps": [
+      "Mix tuna with yogurt and mustard.",
+      "Add chopped cucumber and tomato.",
+      "Wrap in a whole-wheat wrap and eat."
+    ],
+    "notes": "If tuna is salty, rinse it briefly in water and drain."
+  },
+  {
+    "id": "recipe_lentil_soup_1",
+    "title": "Quick Lentil Soup (Low Salt)",
+    "tags": ["low_salt", "high_fiber", "easy", "vegetarian"],
+    "time_minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "1 cup red lentils (rinsed)",
+      "4 cups water",
+      "1 onion (chopped)",
+      "1 carrot (chopped)",
+      "1 tsp cumin",
+      "Black pepper",
+      "Lemon (optional)"
+    ],
+    "steps": [
+      "Put lentils, water, onion, and carrot in a pot.",
+      "Boil, then simmer 15–20 minutes until soft.",
+      "Add cumin and pepper. Squeeze lemon if you like."
+    ],
+    "notes": "No stock needed—use spices for flavor."
+  },
+  {
+    "id": "recipe_egg_veg_omelet_1",
+    "title": "Veggie Omelet",
+    "tags": ["easy", "breakfast", "high_protein", "diabetes_friendly"],
+    "time_minutes": 10,
+    "servings": 1,
+    "ingredients": [
+      "2 eggs",
+      "1/2 cup chopped vegetables (spinach, tomato, mushrooms)",
+      "1 tsp olive oil",
+      "Black pepper"
+    ],
+    "steps": [
+      "Beat eggs with pepper.",
+      "Cook vegetables in a pan for 2–3 minutes.",
+      "Add eggs. Cook until set. Fold and serve."
+    ],
+    "notes": "Add a side of fruit if you want something sweet."
+  },
+  {
+    "id": "recipe_salmon_rice_1",
+    "title": "Baked Salmon with Brown Rice",
+    "tags": ["easy", "high_protein", "cholesterol_friendly", "low_salt"],
+    "time_minutes": 25,
+    "servings": 1,
+    "ingredients": [
+      "1 salmon fillet",
+      "1 tsp olive oil",
+      "Black pepper",
+      "Lemon",
+      "1/2 cup cooked brown rice",
+      "1 cup steamed vegetables"
+    ],
+    "steps": [
+      "Bake salmon at 200°C for 12–15 minutes.",
+      "Season with pepper and lemon.",
+      "Serve with brown rice and steamed vegetables."
+    ],
+    "notes": "Avoid salty marinades."
+  },
+  {
+    "id": "recipe_chickpea_bowl_1",
+    "title": "Chickpea Veggie Bowl",
+    "tags": ["vegetarian", "high_fiber", "easy", "diabetes_friendly"],
+    "time_minutes": 12,
+    "servings": 1,
+    "ingredients": [
+      "1 cup chickpeas (rinsed)",
+      "Chopped cucumber and tomato",
+      "1 tbsp olive oil",
+      "Lemon",
+      "Black pepper"
+    ],
+    "steps": [
+      "Rinse chickpeas and put in a bowl.",
+      "Add cucumber and tomato.",
+      "Add olive oil, lemon, and pepper. Mix and eat."
+    ],
+    "notes": "Rinsing chickpeas reduces salt."
+  },
+  {
+    "id": "recipe_greek_salad_1",
+    "title": "Simple Greek-Style Salad",
+    "tags": ["easy", "low_salt", "vegetarian"],
+    "time_minutes": 8,
+    "servings": 1,
+    "ingredients": [
+      "Cucumber",
+      "Tomato",
+      "Onion (optional)",
+      "Olive oil",
+      "Lemon",
+      "A small piece of cheese (optional)"
+    ],
+    "steps": [
+      "Chop vegetables.",
+      "Add olive oil and lemon.",
+      "Add a small piece of cheese if you want, but keep it small."
+    ],
+    "notes": "Cheese can be salty—use a little."
+  },
+  {
+    "id": "recipe_yogurt_fruit_snack_1",
+    "title": "Yogurt + Fruit Snack",
+    "tags": ["easy", "diabetes_friendly", "no_added_sugar", "snack"],
+    "time_minutes": 2,
+    "servings": 1,
+    "ingredients": [
+      "Plain yogurt",
+      "Fruit (berries, apple slices, or banana)",
+      "Cinnamon (optional)"
+    ],
+    "steps": [
+      "Put yogurt in a bowl.",
+      "Add fruit on top.",
+      "Add cinnamon if you like."
+    ],
+    "notes": "Choose plain yogurt to reduce sugar."
+  },
+  {
+    "id": "recipe_bean_toast_1",
+    "title": "Beans on Whole-Wheat Toast",
+    "tags": ["high_fiber", "easy", "vegetarian", "lunch"],
+    "time_minutes": 8,
+    "servings": 1,
+    "ingredients": [
+      "1 slice whole-wheat bread",
+      "1/2 cup beans (low-salt if possible, rinsed)",
+      "Black pepper",
+      "Olive oil (optional)"
+    ],
+    "steps": [
+      "Toast the bread.",
+      "Warm the beans in a pan or microwave.",
+      "Put beans on toast. Add pepper. Add a tiny drizzle of olive oil if you want."
+    ],
+    "notes": "Rinse canned beans to reduce salt."
+  },
+  {
+    "id": "recipe_chicken_sandwich_1",
+    "title": "Chicken and Avocado Sandwich",
+    "tags": ["easy", "lunch", "high_protein"],
+    "time_minutes": 10,
+    "servings": 1,
+    "ingredients": [
+      "2 slices whole-wheat bread",
+      "Cooked chicken pieces",
+      "1/2 avocado",
+      "Tomato slices",
+      "Black pepper"
+    ],
+    "steps": [
+      "Mash avocado on bread.",
+      "Add chicken and tomato.",
+      "Add pepper. Close and eat."
+    ],
+    "notes": "Avoid processed chicken slices (often high salt)."
+  },
+  {
+    "id": "recipe_veg_stirfry_1",
+    "title": "Easy Vegetable Stir-Fry",
+    "tags": ["vegetarian", "easy", "low_salt"],
+    "time_minutes": 15,
+    "servings": 2,
+    "ingredients": [
+      "2 cups mixed vegetables",
+      "1 tbsp olive oil",
+      "Garlic (fresh or powder)",
+      "Black pepper",
+      "Lemon (optional)"
+    ],
+    "steps": [
+      "Heat oil in a pan.",
+      "Add vegetables and garlic. Cook 8–10 minutes.",
+      "Add pepper and lemon if you want."
+    ],
+    "notes": "Skip soy sauce or use a very small amount (it’s salty)."
+  },
+  {
+    "id": "recipe_rice_chicken_bowl_1",
+    "title": "Simple Chicken Rice Bowl",
+    "tags": ["easy", "high_protein", "low_salt"],
+    "time_minutes": 12,
+    "servings": 1,
+    "ingredients": [
+      "1/2 cup cooked rice",
+      "Cooked chicken pieces",
+      "1 cup vegetables",
+      "Lemon",
+      "Pepper"
+    ],
+    "steps": [
+      "Put rice in a bowl.",
+      "Add chicken and vegetables.",
+      "Add lemon and pepper. Mix and eat."
+    ],
+    "notes": "Use leftover chicken to save time."
+  },
+  {
+    "id": "recipe_baked_potato_1",
+    "title": "Baked Potato with Yogurt",
+    "tags": ["easy", "vegetarian", "low_salt"],
+    "time_minutes": 30,
+    "servings": 1,
+    "ingredients": [
+      "1 potato",
+      "2 tbsp plain yogurt",
+      "Black pepper",
+      "Chopped herbs (optional)"
+    ],
+    "steps": [
+      "Bake potato until soft (oven or microwave).",
+      "Cut open and add yogurt.",
+      "Add pepper and herbs."
+    ],
+    "notes": "A simple alternative to salty butter and cheese."
+  },
+  {
+    "id": "recipe_overnight_oats_1",
+    "title": "Overnight Oats",
+    "tags": ["easy", "breakfast", "high_fiber", "cholesterol_friendly"],
+    "time_minutes": 5,
+    "servings": 1,
+    "ingredients": [
+      "1/2 cup oats",
+      "1/2 cup milk",
+      "1/2 cup yogurt (optional)",
+      "Fruit",
+      "Cinnamon (optional)"
+    ],
+    "steps": [
+      "Mix oats and milk in a jar or bowl.",
+      "Add yogurt if you want.",
+      "Leave in the fridge overnight.",
+      "Add fruit in the morning."
+    ],
+    "notes": "Good for quick mornings."
+  },
+  {
+    "id": "recipe_veg_pasta_1",
+    "title": "Vegetable Pasta (Light Sauce)",
+    "tags": ["easy", "vegetarian"],
+    "time_minutes": 18,
+    "servings": 2,
+    "ingredients": [
+      "2 cups cooked pasta",
+      "2 cups vegetables",
+      "1 tbsp olive oil",
+      "Garlic",
+      "Black pepper"
+    ],
+    "steps": [
+      "Cook pasta.",
+      "Cook vegetables with olive oil and garlic.",
+      "Mix pasta and vegetables. Add pepper."
+    ],
+    "notes": "Avoid salty jar sauces, or use a small amount."
+  },
+  {
+    "id": "recipe_soup_veg_1",
+    "title": "Vegetable Soup (No Stock)",
+    "tags": ["easy", "vegetarian", "low_salt"],
+    "time_minutes": 30,
+    "servings": 3,
+    "ingredients": [
+      "Chopped vegetables (any mix)",
+      "5 cups water",
+      "1 tsp cumin or mixed herbs",
+      "Black pepper",
+      "Lemon (optional)"
+    ],
+    "steps": [
+      "Add vegetables and water to a pot.",
+      "Boil then simmer 20 minutes.",
+      "Add spices, pepper, and lemon if you want."
+    ],
+    "notes": "Great for batch cooking."
+  },
+  {
+    "id": "recipe_fish_pan_1",
+    "title": "Pan-Seared Fish with Lemon",
+    "tags": ["low_salt", "high_protein", "easy"],
+    "time_minutes": 12,
+    "servings": 1,
+    "ingredients": [
+      "1 fish fillet",
+      "1 tsp olive oil",
+      "Pepper",
+      "Lemon",
+      "Side vegetables"
+    ],
+    "steps": [
+      "Heat oil in a pan.",
+      "Cook fish 3–4 minutes per side.",
+      "Add pepper and lemon. Serve with vegetables."
+    ],
+    "notes": "Avoid salty seasoning blends."
+  },
+  {
+    "id": "recipe_hummus_snack_1",
+    "title": "Carrots with Hummus",
+    "tags": ["easy", "snack", "vegetarian"],
+    "time_minutes": 3,
+    "servings": 1,
+    "ingredients": [
+      "Carrot sticks",
+      "2 tbsp hummus"
+    ],
+    "steps": [
+      "Wash and cut carrots.",
+      "Dip in hummus and eat."
+    ],
+    "notes": "Choose lower-salt hummus if available."
+  },
+  {
+    "id": "recipe_egg_salad_1",
+    "title": "Simple Egg Salad (Light)",
+    "tags": ["easy", "lunch", "high_protein"],
+    "time_minutes": 12,
+    "servings": 1,
+    "ingredients": [
+      "2 boiled eggs",
+      "1 tbsp plain yogurt",
+      "Pepper",
+      "Chopped cucumber (optional)"
+    ],
+    "steps": [
+      "Chop boiled eggs.",
+      "Mix with yogurt and pepper.",
+      "Add cucumber if you want. Serve in a sandwich or with salad."
+    ],
+    "notes": "Skip extra salt—pepper and lemon help."
+  },
+  {
+    "id": "recipe_quinoa_veggie_bowl_1",
+    "title": "Quinoa Veggie Bowl",
+    "tags": ["vegetarian", "high_fiber", "easy", "low_salt"],
+    "time_minutes": 20,
+    "servings": 1,
+    "ingredients": [
+      "1/2 cup cooked quinoa",
+      "1 cup mixed vegetables (spinach, peppers, zucchini)",
+      "1 tsp olive oil",
+      "Lemon juice",
+      "Black pepper"
+    ],
+    "steps": [
+      "Warm quinoa in a bowl.",
+      "Saute vegetables with olive oil until tender.",
+      "Combine and add lemon juice and pepper."
+    ],
+    "notes": "Add herbs like parsley for extra flavor."
+  },
+  {
+    "id": "recipe_turkey_spinach_wrap_1",
+    "title": "Turkey and Spinach Wrap",
+    "tags": ["high_protein", "easy", "lunch", "low_salt"],
+    "time_minutes": 8,
+    "servings": 1,
+    "ingredients": [
+      "1 whole wheat tortilla",
+      "3 oz sliced turkey (low sodium)",
+      "Handful of spinach",
+      "1 tbsp plain yogurt or hummus"
+    ],
+    "steps": [
+      "Spread yogurt or hummus on the tortilla.",
+      "Add turkey and spinach.",
+      "Roll tightly and slice in half."
+    ],
+    "notes": "Choose low-sodium turkey when possible."
+  },
+  {
+    "id": "recipe_tofu_stir_fry_1",
+    "title": "Tofu and Veggie Stir-Fry",
+    "tags": ["vegetarian", "easy", "low_salt", "high_protein"],
+    "time_minutes": 15,
+    "servings": 1,
+    "ingredients": [
+      "1/2 block firm tofu, cubed",
+      "1 cup mixed vegetables (broccoli, carrots, peppers)",
+      "1 tsp olive oil",
+      "Garlic powder",
+      "Pepper"
+    ],
+    "steps": [
+      "Saute tofu in olive oil until lightly browned.",
+      "Add vegetables and cook until tender.",
+      "Season with garlic powder and pepper."
+    ],
+    "notes": "Use lemon or vinegar instead of salty sauces."
+  },
+  {
+    "id": "recipe_beans_rice_1",
+    "title": "Beans and Brown Rice Bowl",
+    "tags": ["vegetarian", "high_fiber", "easy", "low_salt"],
+    "time_minutes": 12,
+    "servings": 1,
+    "ingredients": [
+      "1/2 cup cooked brown rice",
+      "1/2 cup canned beans, rinsed",
+      "1/4 cup diced tomatoes",
+      "Cumin",
+      "Lime juice"
+    ],
+    "steps": [
+      "Warm rice and beans.",
+      "Stir in tomatoes and cumin.",
+      "Top with lime juice."
+    ],
+    "notes": "Rinse beans to reduce sodium."
+  },
+  {
+    "id": "recipe_baked_cod_1",
+    "title": "Baked Cod with Lemon",
+    "tags": ["high_protein", "low_salt", "easy", "dinner"],
+    "time_minutes": 18,
+    "servings": 1,
+    "ingredients": [
+      "1 cod fillet",
+      "1 tsp olive oil",
+      "Lemon slices",
+      "Black pepper"
+    ],
+    "steps": [
+      "Place cod on a baking sheet.",
+      "Drizzle with olive oil and add lemon slices.",
+      "Bake at 400F until fish flakes easily."
+    ],
+    "notes": "Serve with steamed vegetables."
+  },
+  {
+    "id": "recipe_overnight_oats_1",
+    "title": "Overnight Oats",
+    "tags": ["breakfast", "high_fiber", "easy", "cholesterol_friendly", "vegetarian"],
+    "time_minutes": 5,
+    "servings": 1,
+    "ingredients": [
+      "1/2 cup oats",
+      "1/2 cup milk or yogurt",
+      "1/2 cup berries",
+      "Cinnamon (optional)"
+    ],
+    "steps": [
+      "Mix oats and milk in a jar.",
+      "Refrigerate overnight.",
+      "Top with berries and cinnamon."
+    ],
+    "notes": "Great for a quick morning meal."
+  },
+  {
+    "id": "recipe_yogurt_berries_1",
+    "title": "Greek Yogurt with Berries",
+    "tags": ["breakfast", "easy", "diabetes_friendly", "high_protein", "vegetarian"],
+    "time_minutes": 3,
+    "servings": 1,
+    "ingredients": [
+      "1 cup plain Greek yogurt",
+      "1/2 cup berries",
+      "Sprinkle of nuts (optional)"
+    ],
+    "steps": [
+      "Spoon yogurt into a bowl.",
+      "Top with berries and nuts."
+    ],
+    "notes": "Choose unsweetened yogurt."
+  },
+  {
+    "id": "recipe_veggie_soup_1",
+    "title": "Simple Vegetable Soup",
+    "tags": ["vegetarian", "low_salt", "easy", "high_fiber"],
+    "time_minutes": 25,
+    "servings": 2,
+    "ingredients": [
+      "2 cups low-sodium broth",
+      "1 cup chopped mixed vegetables",
+      "1/2 cup beans (optional)",
+      "Pepper",
+      "Dried herbs"
+    ],
+    "steps": [
+      "Bring broth to a gentle simmer.",
+      "Add vegetables and cook until soft.",
+      "Stir in beans if using and season with herbs."
+    ],
+    "notes": "Use low-sodium broth."
+  }
+]

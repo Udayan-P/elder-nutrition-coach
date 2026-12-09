@@ -1,0 +1,5 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Chip stroke colors for checked state. -->
+    <item android:color="#1A1A1A" android:state_checked="true" />
+    <item android:color="#CFCFCF" />
+</selector>

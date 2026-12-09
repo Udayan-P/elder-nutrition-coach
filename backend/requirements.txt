@@ -1,0 +1,6 @@
+# Backend dependencies for the FastAPI service.
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+pydantic

@@ -1,0 +1,22 @@
+[
+  { "id": "tip_01", "category": "hydration", "tip": "Drink a glass of water with breakfast. Small habits are easier to keep." },
+  { "id": "tip_02", "category": "low_salt", "tip": "Taste food before adding salt. Try lemon, garlic, and herbs first." },
+  { "id": "tip_03", "category": "diabetes_friendly", "tip": "If you want something sweet, choose fruit or plain yogurt instead of candy." },
+  { "id": "tip_04", "category": "cholesterol", "tip": "Add fiber today: oats, beans, or vegetables can support healthy cholesterol." },
+  { "id": "tip_05", "category": "activity", "tip": "A short walk after meals can support digestion. Go at a comfortable pace." },
+  { "id": "tip_06", "category": "portion", "tip": "Use a simple plate rule: half vegetables, quarter protein, quarter grains." },
+  { "id": "tip_07", "category": "low_salt", "tip": "Rinse canned beans or chickpeas under water to reduce salt." },
+  { "id": "tip_08", "category": "hydration", "tip": "If water tastes boring, add lemon slices or cucumber for flavor." },
+  { "id": "tip_09", "category": "diabetes_friendly", "tip": "Try to avoid sugary drinks. Water or unsweetened tea is a safer choice." },
+  { "id": "tip_10", "category": "cholesterol", "tip": "Choose olive oil more often than butter. Small swaps add up." },
+  { "id": "tip_11", "category": "protein", "tip": "Add protein to meals (eggs, beans, chicken, fish). It helps you feel full longer." },
+  { "id": "tip_12", "category": "sleep", "tip": "If you snack at night, keep it small and light to help sleep." },
+  { "id": "tip_13", "category": "low_salt", "tip": "Packaged foods often hide salt. Fresh foods are usually safer." },
+  { "id": "tip_14", "category": "fiber", "tip": "Add one extra vegetable today. Even a side salad helps." },
+  { "id": "tip_15", "category": "diabetes_friendly", "tip": "Balance carbs with protein: for example, toast + eggs instead of toast alone." },
+  { "id": "tip_16", "category": "meal_prep", "tip": "Cook extra vegetables today so tomorrow’s meal is easier." },
+  { "id": "tip_17", "category": "hydration", "tip": "Keep a bottle nearby as a reminder to sip water during the day." },
+  { "id": "tip_18", "category": "cholesterol", "tip": "Try nuts in small portions. They can be a healthier snack than chips." },
+  { "id": "tip_19", "category": "low_salt", "tip": "Avoid salty sauces when possible. Use lemon and herbs for flavor." },
+  { "id": "tip_20", "category": "activity", "tip": "If standing is hard, gentle chair exercises still count as movement." }
+]

@@ -1,0 +1,12 @@
+<resources>
+    <!-- User-facing copy; keep wording clear and approachable for seniors. -->
+    <string name="app_name">ElderNutritionCoach</string>
+    <string name="back">Back</string>
+    <string name="search_recipes">Search recipes</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="confirm_add_ingredients">Add all ingredients to your grocery list?</string>
+    <string name="confirm_add">Add</string>
+    <string name="todays_tip_title">Today\'s tip</string>
+    <string name="last_tip_title">Last tip</string>
+</resources>

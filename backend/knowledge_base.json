@@ -1,0 +1,83 @@
+[
+  {
+    "patterns": ["low salt dinner", "high blood pressure dinner", "reduce salt dinner"],
+    "answer": "Simple low-salt dinner: baked chicken or fish + steamed vegetables + brown rice. Use lemon, garlic, pepper, and herbs instead of salt. Avoid processed meats and salty sauces."
+  },
+  {
+    "patterns": ["low salt snacks", "snack low salt", "no salt snack"],
+    "answer": "Low-salt snack ideas: fruit, plain yogurt, unsalted nuts (small handful), carrots with hummus, or oatmeal. Avoid chips and processed meats."
+  },
+  {
+    "patterns": ["cholesterol breakfast", "high cholesterol breakfast", "lower cholesterol breakfast"],
+    "answer": "A cholesterol-friendly breakfast: oats with fruit and a small handful of nuts. Choose low-fat milk or yogurt. Limit fried foods and processed meats."
+  },
+  {
+    "patterns": ["diabetes snack", "sweet craving", "something sweet tonight", "craving dessert"],
+    "answer": "If you want something sweet, try one small option: plain yogurt with cinnamon, fruit, or a small handful of nuts. Avoid sugary drinks and large portions late at night."
+  },
+  {
+    "patterns": ["portion size", "how much should i eat", "portion guidance"],
+    "answer": "Easy portion guide: 1/2 plate vegetables, 1/4 plate protein (chicken, fish, beans), 1/4 plate whole grains (brown rice, oats). Eat slowly and stop when comfortably full."
+  },
+  {
+    "patterns": ["healthy breakfast", "what should i eat for breakfast", "breakfast idea"],
+    "answer": "Simple breakfast: oats with fruit OR eggs with vegetables. If you want, add plain yogurt. Keep it simple and avoid sugary cereals."
+  },
+  {
+    "patterns": ["healthy lunch", "lunch idea", "what should i eat for lunch"],
+    "answer": "Simple lunch: whole-wheat wrap with tuna or chicken + vegetables. Or a chickpea salad bowl with olive oil and lemon."
+  },
+  {
+    "patterns": ["healthy dinner", "dinner idea", "what should i eat for dinner"],
+    "answer": "Simple dinner: protein (chicken/fish/beans) + vegetables + a small portion of rice or potatoes. Use lemon, garlic, and herbs for flavor."
+  },
+  {
+    "patterns": ["drink water", "hydration", "how much water"],
+    "answer": "Try drinking water regularly through the day. A simple habit: one glass with each meal. If plain water is boring, add lemon slices."
+  },
+  {
+    "patterns": ["constipation", "constipated", "hard stool"],
+    "answer": "To support regular bowel movements: add fiber (oats, beans, vegetables) and drink more water. Gentle walking can also help."
+  },
+  {
+    "patterns": ["high blood pressure", "bp food", "pressure food"],
+    "answer": "For high blood pressure, focus on low-salt meals. Choose fresh foods more often than packaged foods. Flavor with herbs, garlic, and lemon instead of salt."
+  },
+  {
+    "patterns": ["diabetes friendly", "type 2 diabetes food", "blood sugar food"],
+    "answer": "For type 2 diabetes, aim for balanced meals: protein + vegetables + a small portion of whole grains. Limit sugary drinks and large desserts."
+  },
+  {
+    "patterns": ["high cholesterol", "cholesterol foods", "lower cholesterol"],
+    "answer": "To support healthier cholesterol, choose high-fiber foods (oats, beans, vegetables) and healthy fats (olive oil, nuts). Limit fried foods and processed meats."
+  },
+  {
+    "patterns": ["late night snack", "snack at night", "night snack"],
+    "answer": "If you need a night snack, keep it small: plain yogurt, fruit, or a small handful of nuts. Try to avoid sugary snacks late at night."
+  },
+  {
+    "patterns": ["quick recipe", "easy recipe", "simple recipe"],
+    "answer": "Quick meal idea: chicken or fish + vegetables. Cook protein in a pan, steam vegetables, and add lemon and pepper. Simple and filling."
+  },
+  {
+    "patterns": ["grocery list help", "what should i buy", "shopping list"],
+    "answer": "Simple grocery list: vegetables, fruit, eggs, yogurt, oats, beans/lentils, chicken or fish, brown rice, olive oil, lemon, and herbs/spices."
+  },
+  {
+    "patterns": ["tired", "low energy", "no energy"],
+    "answer": "If you feel low energy, try a balanced snack: yogurt + fruit, or whole-wheat toast + eggs. Drink water too. If it continues, speak with a healthcare professional."
+  },
+  {
+    "patterns": ["too much salt", "salty food", "reduce salty taste"],
+    "answer": "To reduce salty taste, rinse canned foods (beans, tuna). Cook more fresh food. Use lemon, garlic, pepper, and herbs to keep flavor strong without salt."
+  },
+  {
+    "patterns": ["healthy cooking", "how to cook healthy", "healthy cooking tips"],
+    "answer": "Healthy cooking basics: grill, bake, steam, or sauté with a small amount of olive oil. Add vegetables. Use herbs and lemon for flavor. Avoid deep frying."
+  },
+  {
+    "patterns": ["help me plan meals", "meal plan", "plan my meals"],
+    "answer": "Simple daily plan: Breakfast (oats or eggs + veg), Lunch (wrap/salad bowl), Dinner (protein + veg + small grains). If you tell me your condition (diabetes/BP), I can tailor it."
+  }
+]
+

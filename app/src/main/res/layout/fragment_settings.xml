@@ -1,0 +1,226 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <!-- Settings content for reminders and dietary preferences. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/back_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back"
+                android:padding="8dp"
+                android:src="@drawable/ic_back"
+                android:tint="@color/black" />
+
+            <TextView
+                android:id="@+id/page_title"
+                style="@style/TextAppearance.ElderNutritionCoach.PageTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Settings" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Reminders"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.SectionTitle" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_hydration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="48dp"
+            android:text="Hydration reminder"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.BodyLarge"
+            android:thumbTint="@color/switch_thumb"
+            android:trackTint="@color/switch_track" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_daily_tip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="48dp"
+            android:text="Daily tip reminder"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.BodyLarge"
+            android:thumbTint="@color/switch_thumb"
+            android:trackTint="@color/switch_track" />
+
+        <TextView
+            android:id="@+id/daily_tip_time_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Daily tip time"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.Body"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/daily_tip_time_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Set time" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Dietary preferences"
+            android:textAppearance="@style/TextAppearance.ElderNutritionCoach.SectionTitle" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/diet_chip_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:singleSelection="false">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_diabetic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Diabetic-Friendly"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_low_sodium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Low Sodium"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_vegetarian"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Vegetarian"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_high_protein"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="High Protein"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_high_fiber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="High Fiber"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_low_cholesterol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Cholesterol Friendly"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_easy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="8dp"
+                android:checkable="true"
+                android:minHeight="44dp"
+                android:text="Easy"
+                android:textSize="16sp"
+                app:chipCornerRadius="20dp"
+                app:chipBackgroundColor="@color/chip_background"
+                app:chipStrokeColor="@color/chip_stroke"
+                app:chipStrokeWidth="1dp"
+                app:checkedIconVisible="false"
+                android:textColor="@color/chip_text" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/view_disclaimer_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="View safety disclaimer" />
+    </LinearLayout>
+</ScrollView>
